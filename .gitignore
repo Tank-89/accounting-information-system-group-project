@@ -1,0 +1,10 @@
+.ais-qa/
+.statamcp/
+课本/
+小组作业要求/
+现有的proposal/
+__pycache__/
+*.py[co]
+*.writer.lock
+CampusAIS/workbooks/
+CampusAIS_Show/workbooks/

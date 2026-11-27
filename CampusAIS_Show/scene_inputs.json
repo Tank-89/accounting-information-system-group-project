@@ -1,0 +1,275 @@
+{
+  "1": {
+    "action": "create_po",
+    "role": "采购员",
+    "date": "2026-09-02",
+    "values": [
+      "1",
+      "1",
+      "20",
+      "11"
+    ]
+  },
+  "2": {
+    "action": "approve_po",
+    "role": "经理",
+    "date": "2026-09-02",
+    "values": [
+      "1"
+    ]
+  },
+  "3": {
+    "action": "receive",
+    "role": "仓管员",
+    "date": "2026-09-03",
+    "values": [
+      "1",
+      "1",
+      "12"
+    ]
+  },
+  "4": {
+    "action": "register_bill",
+    "role": "应付会计",
+    "date": "2026-09-03",
+    "values": [
+      "1",
+      "INV-0903",
+      "1",
+      "20",
+      "11"
+    ]
+  },
+  "5": {
+    "action": "match_bill",
+    "role": "应付会计",
+    "date": "2026-09-03",
+    "values": [
+      "1"
+    ]
+  },
+  "6": {
+    "action": "receive",
+    "role": "仓管员",
+    "date": "2026-09-05",
+    "values": [
+      "1",
+      "1",
+      "8"
+    ]
+  },
+  "7": {
+    "action": "match_bill",
+    "role": "应付会计",
+    "date": "2026-09-05",
+    "values": [
+      "1"
+    ]
+  },
+  "8": {
+    "action": "create_sale",
+    "role": "销售员",
+    "date": "2026-09-06",
+    "values": [
+      "1",
+      "2026-09-20",
+      "社团赊销",
+      "1",
+      "8",
+      "18"
+    ]
+  },
+  "9": {
+    "action": "approve_sale",
+    "role": "经理",
+    "date": "2026-09-06",
+    "values": [
+      "1"
+    ]
+  },
+  "10": {
+    "action": "deliver",
+    "role": "仓管员",
+    "date": "2026-09-06",
+    "values": [
+      "1",
+      ""
+    ]
+  },
+  "11": {
+    "action": "collect",
+    "role": "出纳",
+    "date": "2026-09-10",
+    "values": [
+      "1",
+      "RCPT-0910",
+      "1",
+      "100"
+    ]
+  },
+  "12": {
+    "action": "return_sale",
+    "role": "仓管员",
+    "date": "2026-09-25",
+    "values": [
+      "1",
+      "1",
+      "1"
+    ]
+  },
+  "13": {
+    "action": "post_return",
+    "role": "会计",
+    "date": "2026-09-25",
+    "values": [
+      "1"
+    ]
+  },
+  "14": {
+    "action": "pay",
+    "role": "出纳",
+    "date": "2026-09-28",
+    "values": [
+      "1",
+      "PAY-0928",
+      "1",
+      "140"
+    ]
+  },
+  "15": {
+    "action": "import_bank",
+    "role": "会计",
+    "date": "2026-09-30",
+    "values": [
+      "500",
+      "600",
+      "九月银行流水.csv"
+    ]
+  },
+  "16": {
+    "action": "review_bank",
+    "role": "会计",
+    "date": "2026-09-30",
+    "values": []
+  },
+  "18": {
+    "action": "prepare_ecl",
+    "role": "会计",
+    "date": "2026-09-30",
+    "values": []
+  },
+  "19": {
+    "action": "post_ecl",
+    "role": "经理",
+    "date": "2026-09-30",
+    "values": [
+      "1"
+    ]
+  },
+  "20": {
+    "action": "scan_audit",
+    "role": "会计",
+    "date": "2026-09-30",
+    "values": []
+  },
+  "22": {
+    "action": "close_period",
+    "role": "经理",
+    "date": "2026-09-30",
+    "values": []
+  },
+  "29": {
+    "action": "import_forecast_history",
+    "role": "会计",
+    "date": "2026-10-01",
+    "values": [
+      "1",
+      "需求历史.csv"
+    ]
+  },
+  "30": {
+    "action": "forecast_publish",
+    "role": "经理",
+    "date": "2026-10-01",
+    "values": [
+      "1"
+    ]
+  },
+  "32": {
+    "action": "create_po",
+    "role": "采购员",
+    "date": "2026-09-02",
+    "values": [
+      "1",
+      "1",
+      "20",
+      "11"
+    ]
+  },
+  "33": {
+    "action": "approve_po",
+    "role": "经理",
+    "date": "2026-09-02",
+    "values": [
+      "1"
+    ]
+  },
+  "34": {
+    "action": "receive",
+    "role": "仓管员",
+    "date": "2026-09-03",
+    "values": [
+      "1",
+      "1",
+      "20"
+    ]
+  },
+  "35": {
+    "action": "register_bill",
+    "role": "应付会计",
+    "date": "2026-09-03",
+    "values": [
+      "1",
+      "PPV-01",
+      "1",
+      "20",
+      "11.22"
+    ]
+  },
+  "36": {
+    "action": "match_bill",
+    "role": "应付会计",
+    "date": "2026-09-03",
+    "values": [
+      "1"
+    ]
+  },
+  "70": {
+    "action": "create_po",
+    "role": "采购员",
+    "date": "2026-09-02",
+    "values": [
+      "1",
+      "1",
+      "28",
+      "10"
+    ]
+  },
+  "71": {
+    "action": "create_po",
+    "role": "采购员",
+    "date": "2026-09-03",
+    "values": [
+      "1",
+      "1",
+      "25",
+      "10"
+    ]
+  },
+  "72": {
+    "action": "scan_audit",
+    "role": "会计",
+    "date": "2026-09-30",
+    "values": []
+  }
+}
